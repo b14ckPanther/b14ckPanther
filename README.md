@@ -16,10 +16,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/78ef15cc6f6a1c2eb413581bef920c0126c73022/assets/sections/darb-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/78ef15cc6f6a1c2eb413581bef920c0126c73022/assets/sections/darb-light.svg"/>
-  <img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/78ef15cc6f6a1c2eb413581bef920c0126c73022/assets/sections/darb-dark.svg" width="100%" alt="Darb, my side project. Darb is a side project I built on my own time, not for a company. The name means path in Arabic. I started it with Lama, and I built the whole thing myself, from the database to the UI. People search it for local businesses, friends add the places missing from their towns, and the businesses run their own pages on it. It covers the north of Israel today, with about 1,000 real businesses."/>
+  <img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/78ef15cc6f6a1c2eb413581bef920c0126c73022/assets/sections/darb-dark.svg" width="100%" alt="Darb, my side project. Darb is a side project I built on my own time, not for a company. The name means path in Arabic. I started it with Lama, and I built the whole thing myself, from the database to the UI. People search it for local businesses, friends add the places missing from their towns, and the businesses run their own pages on it. It covers the north of Israel today, with about 15,000 real businesses."/>
 </picture>
 
-<a href="https://darb.co.il/en"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/78ef15cc6f6a1c2eb413581bef920c0126c73022/assets/darb.svg" width="100%" alt="Darb search: a request in plain words is read as what, where and must-have. About 1,000 real businesses across 1,138 places and 211 kinds of business, about 1,500 tests on every pull request."/></a>
+<a href="https://darb.co.il/en"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/78ef15cc6f6a1c2eb413581bef920c0126c73022/assets/darb.svg" width="100%" alt="Darb search: a request in plain words is read as what, where and must-have. About 15,000 real businesses across 1,138 places and 211 kinds of business, about 1,500 tests on every pull request."/></a>
 
 <br/>
 
