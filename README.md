@@ -45,7 +45,7 @@
 </picture>
 
 <p>
-<a href="https://paz.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/5b101ee3e86084a29a30b922328002f9e487bd53/assets/projects/yellowshifts.svg" width="49%" alt="YellowShifts: shift scheduling and NFC attendance for fuel stations, in pilot at a working Paz station."/></a>
+<a href="https://paz.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/5b101ee3e86084a29a30b922328002f9e487bd53/assets/projects/yellowshifts.svg" width="49%" alt="YellowShifts: shift scheduling and NFC attendance for fuel stations, in use at three Paz stations."/></a>
 <a href="https://rest.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/5b101ee3e86084a29a30b922328002f9e487bd53/assets/projects/darb-rest.svg" width="49%" alt="Darb REST: digital menus and WhatsApp ordering for restaurants and cafés, run by the owners."/></a>
 </p>
 <p>
