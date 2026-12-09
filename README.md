@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/dc5f34047bc66a19c79af7dcb4259e3d475cb5e6/assets/hero.svg" width="100%" alt="Nour Alden Mousa, junior full-stack and mobile developer with a B.Sc. in Information Systems Engineering (GPA 86), open to junior software engineering roles. Builds products end to end, from the database and API to the interface."/></a>
+<a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/dc5f34047bc66a19c79af7dcb4259e3d475cb5e6/assets/hero.svg" width="100%" alt="Nour Alden Mousa, junior full-stack and mobile developer with a B.Sc. in Information Systems Engineering, AI specialization (GPA 86), open to junior software engineering roles. Builds products end to end, from the database and API to the interface."/></a>
 
 <br/><br/>
 
