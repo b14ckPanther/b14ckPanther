@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/hero.svg" width="100%" alt="Nour Alden Mousa, full-stack and mobile software engineer, open to full-time roles. Builds products end to end, from the database and API to the interface. Founder of Darb, built from zero."/></a>
+<a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/hero.svg" width="100%" alt="Nour Alden Mousa, junior full-stack and mobile developer with a B.Sc. in Information Systems Engineering (GPA 86), open to junior software engineering roles. Builds products end to end, from the database and API to the interface."/></a>
 
 <br/><br/>
 
-<a href="#get-in-touch"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/open-to-work.svg" height="40" alt="Open to full-time roles"/></a>
+<a href="#get-in-touch"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/open-to-work.svg" height="40" alt="Open to junior roles"/></a>
 <a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/portfolio.svg" height="40" alt="Portfolio: portfolio.darb.co.il"/></a>
 <a href="https://www.linkedin.com/in/nouraldenmousa/"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/linkedin.svg" height="40" alt="LinkedIn"/></a>
-<a href="mailto:founder@darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/email.svg" height="40" alt="Email founder@darb.co.il"/></a>
+<a href="mailto:nouraldenmousa.is@gmail.com"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/email.svg" height="40" alt="Email nouraldenmousa.is@gmail.com"/></a>
 
 </div>
 
@@ -16,7 +16,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/sections/darb-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/sections/darb-light.svg"/>
-  <img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/sections/darb-dark.svg" width="100%" alt="Darb, my personal project. Darb is my own thing, not something I built for a company. The name means path in Arabic. Lama, my co-founder, and I started it from scratch, and I built the whole thing myself, from the database to the UI. People search it for local businesses, friends add the places missing from their towns, and the businesses run their own pages on it. Right now it covers the north of Israel. I want it in every town in the country, and then beyond."/>
+  <img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/sections/darb-dark.svg" width="100%" alt="Darb, my side project. Darb is a side project I built on my own time, not for a company. The name means path in Arabic. I started it with Lama, and I built the whole thing myself, from the database to the UI. People search it for local businesses, friends add the places missing from their towns, and the businesses run their own pages on it. It covers the north of Israel today, with more than 13,000 real businesses."/>
 </picture>
 
 <a href="https://darb.co.il/en"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/darb.svg" width="100%" alt="Darb search: a request in plain words is read as what, where and must-have. 13,000+ real businesses across 1,138 places and 211 kinds of business, about 1,500 tests on every pull request."/></a>
@@ -111,10 +111,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/sections/contact-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/sections/contact-light.svg"/>
-  <img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/sections/contact-dark.svg" width="100%" alt="Get in touch. I'm looking for a full-time job as a software engineer, full-stack, frontend or mobile. I like owning a feature all the way, from the data model to the last pixel, and Darb is the best example of how I work. If that sounds useful to your team, I'd love to talk."/>
+  <img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/sections/contact-dark.svg" width="100%" alt="Get in touch. I'm looking for a junior software engineering role: full-stack, frontend or mobile. I like owning a feature all the way, from the data model to the last pixel. Darb, my side project, is the best example of how I work. If that sounds useful to your team, I'd love to talk."/>
 </picture>
 
-<a href="mailto:founder@darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/email.svg" height="40" alt="Email founder@darb.co.il"/></a>
+<a href="mailto:nouraldenmousa.is@gmail.com"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/email.svg" height="40" alt="Email nouraldenmousa.is@gmail.com"/></a>
 <a href="https://www.linkedin.com/in/nouraldenmousa/"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/linkedin.svg" height="40" alt="LinkedIn"/></a>
 <a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/53de1a5b4c95ac2ac834f6c93aa66d1232009689/assets/buttons/portfolio.svg" height="40" alt="Portfolio: portfolio.darb.co.il"/></a>
 
