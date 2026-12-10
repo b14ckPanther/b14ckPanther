@@ -3,15 +3,14 @@
   <title id="t">Darb, my side project</title>
   <desc id="d">Darb is a side project I built on my own time, not for a company. The name means path in Arabic. I started it with Lama, and I built the whole thing myself, from the database to the UI. People search it for local businesses, friends add the places missing from their towns, and the businesses run their own pages on it. It covers the north of Israel today, with about 15,000 real businesses.</desc>
   <g font-family="Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-  <text x="40" y="64" fill="#0b2a1f" font-size="44" font-weight="700" letter-spacing="-0.6">Darb, my side project</text>
+  <text x="40" y="64" fill="#061633" font-size="44" font-weight="700" letter-spacing="-0.6">Darb, my side project</text>
   <path d="M 609 50 H 1142" stroke="#c08a2e" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="1 9" stroke-linecap="round"/>
   <circle cx="1154" cy="50" r="6" fill="#c08a2e"/>
-  <circle cx="1154" cy="50" r="12" fill="none" stroke="#c08a2e" stroke-opacity="0.35"/>
-  <text x="40" y="124" fill="#3b5148" font-size="22" xml:space="preserve">Darb is a side project I built on my own time, not for a company. The name means path</text>
-  <text x="40" y="158" fill="#3b5148" font-size="22" xml:space="preserve">in Arabic. I started it with Lama, and I built the whole thing myself, from the database</text>
-  <text x="40" y="192" fill="#3b5148" font-size="22" xml:space="preserve">to the UI.</text>
-  <text x="40" y="252" fill="#3b5148" font-size="22" xml:space="preserve">People search it for local businesses, friends add the places missing from their towns,</text>
-  <text x="40" y="286" fill="#3b5148" font-size="22" xml:space="preserve">and the businesses run their own pages on it. It covers the north of Israel today, with</text>
-  <text x="40" y="320" fill="#3b5148" font-size="22" xml:space="preserve">about 15,000 real businesses.</text>
+  <text x="40" y="124" fill="#2f3d5e" font-size="22" xml:space="preserve">Darb is a side project I built on my own time, not for a company. The name means path</text>
+  <text x="40" y="158" fill="#2f3d5e" font-size="22" xml:space="preserve">in Arabic. I started it with Lama, and I built the whole thing myself, from the database</text>
+  <text x="40" y="192" fill="#2f3d5e" font-size="22" xml:space="preserve">to the UI.</text>
+  <text x="40" y="252" fill="#2f3d5e" font-size="22" xml:space="preserve">People search it for local businesses, friends add the places missing from their towns,</text>
+  <text x="40" y="286" fill="#2f3d5e" font-size="22" xml:space="preserve">and the businesses run their own pages on it. It covers the north of Israel today, with</text>
+  <text x="40" y="320" fill="#2f3d5e" font-size="22" xml:space="preserve">about 15,000 real businesses.</text>
   </g>
 </svg>

@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/hero.svg" width="100%" alt="Nour Alden Mousa, junior full-stack and mobile developer with a B.Sc. in Information Systems Engineering, AI specialization (GPA 86), open to junior software engineering roles. Builds products end to end, from the database and API to the interface."/></a>
+<a href="https://zangeel.dev"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/hero.svg" width="100%" alt="Nour Alden Mousa, junior full-stack and mobile developer with a B.Sc. in Information Systems Engineering, AI specialization (GPA 86), open to junior software engineering roles. Builds products end to end, from the database and API to the interface."/></a>
 
 <br/><br/>
 
 <a href="#get-in-touch"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/open-to-work.svg" height="40" alt="Open to junior roles"/></a>
-<a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/portfolio.svg" height="40" alt="Portfolio: portfolio.darb.co.il"/></a>
+<a href="https://zangeel.dev"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/portfolio.svg" height="40" alt="Portfolio: zangeel.dev"/></a>
 <a href="https://www.linkedin.com/in/nouraldenmousa/"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/linkedin.svg" height="40" alt="LinkedIn"/></a>
 <a href="mailto:nouraldenmousa.is@gmail.com"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/email.svg" height="40" alt="Email nouraldenmousa.is@gmail.com"/></a>
 
@@ -50,7 +50,7 @@
 </p>
 <p>
 <a href="https://caramel.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/projects/caramel.svg" width="49%" alt="Caramel: a menu where caramel pours down the page and wraps each dish. Built with Lama."/></a>
-<a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/projects/nours-world.svg" width="49%" alt="Nour's World: a playable 3D portfolio. Drive an island where every landmark is a product."/></a>
+<a href="https://zangeel.dev"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/projects/nours-world.svg" width="49%" alt="Nour's World: a playable 3D portfolio. Drive an island where every landmark is a product."/></a>
 </p>
 
 <a href="https://github.com/b14ckPanther/PazShifts"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/src-pazshifts.svg" height="34" alt="Source: PazShifts (YellowShifts)"/></a>
@@ -116,7 +116,7 @@
 
 <a href="mailto:nouraldenmousa.is@gmail.com"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/email.svg" height="40" alt="Email nouraldenmousa.is@gmail.com"/></a>
 <a href="https://www.linkedin.com/in/nouraldenmousa/"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/linkedin.svg" height="40" alt="LinkedIn"/></a>
-<a href="https://portfolio.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/portfolio.svg" height="40" alt="Portfolio: portfolio.darb.co.il"/></a>
+<a href="https://zangeel.dev"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/208508d250a74d4ba36794d35e300792c19c07dc/assets/buttons/portfolio.svg" height="40" alt="Portfolio: zangeel.dev"/></a>
 
 <br/><br/>
 

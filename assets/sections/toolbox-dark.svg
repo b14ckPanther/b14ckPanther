@@ -3,12 +3,11 @@
   <title id="t">Toolbox</title>
   <desc id="d">Languages: TypeScript, JavaScript, Java, C#, Python, Dart, C. Web: Next.js, React, Angular, Tailwind, Three.js. Mobile: Flutter, React Native. Backend: Node.js, NestJS, Spring Boot, .NET, FastAPI, Prisma, Supabase. Data: PostgreSQL, Redis, MongoDB, Elasticsearch, MySQL. AI and ML: PyTorch, Claude API, LangGraph, MediaPipe, ONNX Runtime. Ship: Vercel, Cloudflare, Docker, GitHub Actions, Linux, Figma.</desc>
   <g font-family="Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-  <text x="40" y="64" fill="#fbf7ec" font-size="44" font-weight="700" letter-spacing="-0.6">Toolbox</text>
+  <text x="40" y="64" fill="#f7f9fd" font-size="44" font-weight="700" letter-spacing="-0.6">Toolbox</text>
   <path d="M 240 50 H 1142" stroke="#d9a54c" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="1 9" stroke-linecap="round"/>
   <circle cx="1154" cy="50" r="6" fill="#d9a54c"/>
-  <circle cx="1154" cy="50" r="12" fill="none" stroke="#d9a54c" stroke-opacity="0.35"/>
-  <path d="M 40 102 H 1160" stroke="#24342c"/>
-  <text x="40" y="154" fill="#fbf7ec" font-size="20" font-weight="500">Languages</text>
+  <path d="M 40 102 H 1160" stroke="#1b2744"/>
+  <text x="40" y="154" fill="#f7f9fd" font-size="20" font-weight="500">Languages</text>
   <svg x="240.0" y="120" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -16,7 +15,7 @@
         </g>
         
   </svg>
-  <text x="266" y="196" fill="#8fa497" font-size="14" text-anchor="middle">TypeScript</text>
+  <text x="266" y="196" fill="#93a3c6" font-size="14" text-anchor="middle">TypeScript</text>
   <svg x="352.0" y="120" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -29,7 +28,7 @@
         </g>
         
   </svg>
-  <text x="378" y="196" fill="#8fa497" font-size="14" text-anchor="middle">JavaScript</text>
+  <text x="378" y="196" fill="#93a3c6" font-size="14" text-anchor="middle">JavaScript</text>
   <svg x="464.0" y="120" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -37,7 +36,7 @@
         </g>
         
   </svg>
-  <text x="490" y="196" fill="#8fa497" font-size="14" text-anchor="middle">Java</text>
+  <text x="490" y="196" fill="#93a3c6" font-size="14" text-anchor="middle">Java</text>
   <svg x="576.0" y="120" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -45,7 +44,7 @@
         </g>
         
   </svg>
-  <text x="602" y="196" fill="#8fa497" font-size="14" text-anchor="middle">C#</text>
+  <text x="602" y="196" fill="#93a3c6" font-size="14" text-anchor="middle">C#</text>
   <svg x="688.0" y="120" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -53,7 +52,7 @@
         </g>
         
   </svg>
-  <text x="714" y="196" fill="#8fa497" font-size="14" text-anchor="middle">Python</text>
+  <text x="714" y="196" fill="#93a3c6" font-size="14" text-anchor="middle">Python</text>
   <svg x="800.0" y="120" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -61,7 +60,7 @@
         </g>
         
   </svg>
-  <text x="826" y="196" fill="#8fa497" font-size="14" text-anchor="middle">Dart</text>
+  <text x="826" y="196" fill="#93a3c6" font-size="14" text-anchor="middle">Dart</text>
   <svg x="912.0" y="120" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -73,9 +72,9 @@
         </g>
         
   </svg>
-  <text x="938" y="196" fill="#8fa497" font-size="14" text-anchor="middle">C</text>
-  <path d="M 40 214 H 1160" stroke="#24342c"/>
-  <text x="40" y="266" fill="#fbf7ec" font-size="20" font-weight="500">Web</text>
+  <text x="938" y="196" fill="#93a3c6" font-size="14" text-anchor="middle">C</text>
+  <path d="M 40 214 H 1160" stroke="#1b2744"/>
+  <text x="40" y="266" fill="#f7f9fd" font-size="20" font-weight="500">Web</text>
   <svg x="240.0" y="232" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -83,7 +82,7 @@
         </g>
         
   </svg>
-  <text x="266" y="308" fill="#8fa497" font-size="14" text-anchor="middle">Next.js</text>
+  <text x="266" y="308" fill="#93a3c6" font-size="14" text-anchor="middle">Next.js</text>
   <svg x="352.0" y="232" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -91,7 +90,7 @@
         </g>
         
   </svg>
-  <text x="378" y="308" fill="#8fa497" font-size="14" text-anchor="middle">React</text>
+  <text x="378" y="308" fill="#93a3c6" font-size="14" text-anchor="middle">React</text>
   <svg x="464.0" y="232" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -105,7 +104,7 @@
         </g>
         
   </svg>
-  <text x="490" y="308" fill="#8fa497" font-size="14" text-anchor="middle">Angular</text>
+  <text x="490" y="308" fill="#93a3c6" font-size="14" text-anchor="middle">Angular</text>
   <svg x="576.0" y="232" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -113,7 +112,7 @@
         </g>
         
   </svg>
-  <text x="602" y="308" fill="#8fa497" font-size="14" text-anchor="middle">Tailwind</text>
+  <text x="602" y="308" fill="#93a3c6" font-size="14" text-anchor="middle">Tailwind</text>
   <svg x="688.0" y="232" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -130,9 +129,9 @@
         </g>
         
   </svg>
-  <text x="714" y="308" fill="#8fa497" font-size="14" text-anchor="middle">Three.js</text>
-  <path d="M 40 326 H 1160" stroke="#24342c"/>
-  <text x="40" y="378" fill="#fbf7ec" font-size="20" font-weight="500">Mobile</text>
+  <text x="714" y="308" fill="#93a3c6" font-size="14" text-anchor="middle">Three.js</text>
+  <path d="M 40 326 H 1160" stroke="#1b2744"/>
+  <text x="40" y="378" fill="#f7f9fd" font-size="20" font-weight="500">Mobile</text>
   <svg x="240.0" y="344" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -140,7 +139,7 @@
         </g>
         
   </svg>
-  <text x="266" y="420" fill="#8fa497" font-size="14" text-anchor="middle">Flutter</text>
+  <text x="266" y="420" fill="#93a3c6" font-size="14" text-anchor="middle">Flutter</text>
   <svg x="352.0" y="344" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -148,9 +147,9 @@
         </g>
         
   </svg>
-  <text x="378" y="420" fill="#8fa497" font-size="14" text-anchor="middle">React Native</text>
-  <path d="M 40 438 H 1160" stroke="#24342c"/>
-  <text x="40" y="490" fill="#fbf7ec" font-size="20" font-weight="500">Backend</text>
+  <text x="378" y="420" fill="#93a3c6" font-size="14" text-anchor="middle">React Native</text>
+  <path d="M 40 438 H 1160" stroke="#1b2744"/>
+  <text x="40" y="490" fill="#f7f9fd" font-size="20" font-weight="500">Backend</text>
   <svg x="240.0" y="456" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -158,7 +157,7 @@
         </g>
         
   </svg>
-  <text x="266" y="532" fill="#8fa497" font-size="14" text-anchor="middle">Node.js</text>
+  <text x="266" y="532" fill="#93a3c6" font-size="14" text-anchor="middle">Node.js</text>
   <svg x="352.0" y="456" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -166,7 +165,7 @@
         </g>
         
   </svg>
-  <text x="378" y="532" fill="#8fa497" font-size="14" text-anchor="middle">NestJS</text>
+  <text x="378" y="532" fill="#93a3c6" font-size="14" text-anchor="middle">NestJS</text>
   <svg x="464.0" y="456" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -174,7 +173,7 @@
         </g>
         
   </svg>
-  <text x="490" y="532" fill="#8fa497" font-size="14" text-anchor="middle">Spring Boot</text>
+  <text x="490" y="532" fill="#93a3c6" font-size="14" text-anchor="middle">Spring Boot</text>
   <svg x="576.0" y="456" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -182,7 +181,7 @@
         </g>
         
   </svg>
-  <text x="602" y="532" fill="#8fa497" font-size="14" text-anchor="middle">.NET</text>
+  <text x="602" y="532" fill="#93a3c6" font-size="14" text-anchor="middle">.NET</text>
   <svg x="688.0" y="456" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -194,7 +193,7 @@
         </g>
         
   </svg>
-  <text x="714" y="532" fill="#8fa497" font-size="14" text-anchor="middle">FastAPI</text>
+  <text x="714" y="532" fill="#93a3c6" font-size="14" text-anchor="middle">FastAPI</text>
   <svg x="800.0" y="456" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -202,7 +201,7 @@
         </g>
         
   </svg>
-  <text x="826" y="532" fill="#8fa497" font-size="14" text-anchor="middle">Prisma</text>
+  <text x="826" y="532" fill="#93a3c6" font-size="14" text-anchor="middle">Prisma</text>
   <svg x="912.0" y="456" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -210,9 +209,9 @@
         </g>
         
   </svg>
-  <text x="938" y="532" fill="#8fa497" font-size="14" text-anchor="middle">Supabase</text>
-  <path d="M 40 550 H 1160" stroke="#24342c"/>
-  <text x="40" y="602" fill="#fbf7ec" font-size="20" font-weight="500">Data</text>
+  <text x="938" y="532" fill="#93a3c6" font-size="14" text-anchor="middle">Supabase</text>
+  <path d="M 40 550 H 1160" stroke="#1b2744"/>
+  <text x="40" y="602" fill="#f7f9fd" font-size="20" font-weight="500">Data</text>
   <svg x="240.0" y="568" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -220,7 +219,7 @@
         </g>
         
   </svg>
-  <text x="266" y="644" fill="#8fa497" font-size="14" text-anchor="middle">PostgreSQL</text>
+  <text x="266" y="644" fill="#93a3c6" font-size="14" text-anchor="middle">PostgreSQL</text>
   <svg x="352.0" y="568" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -228,7 +227,7 @@
         </g>
         
   </svg>
-  <text x="378" y="644" fill="#8fa497" font-size="14" text-anchor="middle">Redis</text>
+  <text x="378" y="644" fill="#93a3c6" font-size="14" text-anchor="middle">Redis</text>
   <svg x="464.0" y="568" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -236,7 +235,7 @@
         </g>
         
   </svg>
-  <text x="490" y="644" fill="#8fa497" font-size="14" text-anchor="middle">MongoDB</text>
+  <text x="490" y="644" fill="#93a3c6" font-size="14" text-anchor="middle">MongoDB</text>
   <svg x="576.0" y="568" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -253,7 +252,7 @@
         </g>
         
   </svg>
-  <text x="602" y="644" fill="#8fa497" font-size="14" text-anchor="middle">Elasticsearch</text>
+  <text x="602" y="644" fill="#93a3c6" font-size="14" text-anchor="middle">Elasticsearch</text>
   <svg x="688.0" y="568" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -261,9 +260,9 @@
         </g>
         
   </svg>
-  <text x="714" y="644" fill="#8fa497" font-size="14" text-anchor="middle">MySQL</text>
-  <path d="M 40 662 H 1160" stroke="#24342c"/>
-  <text x="40" y="714" fill="#fbf7ec" font-size="20" font-weight="500">AI and ML</text>
+  <text x="714" y="644" fill="#93a3c6" font-size="14" text-anchor="middle">MySQL</text>
+  <path d="M 40 662 H 1160" stroke="#1b2744"/>
+  <text x="40" y="714" fill="#f7f9fd" font-size="20" font-weight="500">AI and ML</text>
   <svg x="240.0" y="680" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -276,13 +275,13 @@
         </g>
         
   </svg>
-  <text x="266" y="756" fill="#8fa497" font-size="14" text-anchor="middle">PyTorch</text>
-  <rect x="352" y="688" width="111" height="36" rx="18" fill="#12261d" stroke="#1d5a43"/><text x="367" y="712" fill="#e6dfcc" font-size="16" font-weight="500">Claude API</text>
-  <rect x="472.81600000000003" y="688" width="111" height="36" rx="18" fill="#12261d" stroke="#1d5a43"/><text x="487.81600000000003" y="712" fill="#e6dfcc" font-size="16" font-weight="500">LangGraph</text>
-  <rect x="593.408" y="688" width="109" height="36" rx="18" fill="#12261d" stroke="#1d5a43"/><text x="608.408" y="712" fill="#e6dfcc" font-size="16" font-weight="500">MediaPipe</text>
-  <rect x="712.24" y="688" width="143" height="36" rx="18" fill="#12261d" stroke="#1d5a43"/><text x="727.24" y="712" fill="#e6dfcc" font-size="16" font-weight="500">ONNX Runtime</text>
-  <path d="M 40 774 H 1160" stroke="#24342c"/>
-  <text x="40" y="826" fill="#fbf7ec" font-size="20" font-weight="500">Ship</text>
+  <text x="266" y="756" fill="#93a3c6" font-size="14" text-anchor="middle">PyTorch</text>
+  <rect x="352" y="688" width="111" height="36" rx="6" fill="#0b1733" stroke="#1848bc" stroke-opacity="0.7"/><text x="367" y="712" fill="#c8dcf8" font-size="16" font-weight="500">Claude API</text>
+  <rect x="472.81600000000003" y="688" width="111" height="36" rx="6" fill="#0b1733" stroke="#1848bc" stroke-opacity="0.7"/><text x="487.81600000000003" y="712" fill="#c8dcf8" font-size="16" font-weight="500">LangGraph</text>
+  <rect x="593.408" y="688" width="109" height="36" rx="6" fill="#0b1733" stroke="#1848bc" stroke-opacity="0.7"/><text x="608.408" y="712" fill="#c8dcf8" font-size="16" font-weight="500">MediaPipe</text>
+  <rect x="712.24" y="688" width="143" height="36" rx="6" fill="#0b1733" stroke="#1848bc" stroke-opacity="0.7"/><text x="727.24" y="712" fill="#c8dcf8" font-size="16" font-weight="500">ONNX Runtime</text>
+  <path d="M 40 774 H 1160" stroke="#1b2744"/>
+  <text x="40" y="826" fill="#f7f9fd" font-size="20" font-weight="500">Ship</text>
   <svg x="240.0" y="792" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -294,7 +293,7 @@
         </g>
         
   </svg>
-  <text x="266" y="868" fill="#8fa497" font-size="14" text-anchor="middle">Vercel</text>
+  <text x="266" y="868" fill="#93a3c6" font-size="14" text-anchor="middle">Vercel</text>
   <svg x="352.0" y="792" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -302,7 +301,7 @@
         </g>
         
   </svg>
-  <text x="378" y="868" fill="#8fa497" font-size="14" text-anchor="middle">Cloudflare</text>
+  <text x="378" y="868" fill="#93a3c6" font-size="14" text-anchor="middle">Cloudflare</text>
   <svg x="464.0" y="792" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -310,7 +309,7 @@
         </g>
         
   </svg>
-  <text x="490" y="868" fill="#8fa497" font-size="14" text-anchor="middle">Docker</text>
+  <text x="490" y="868" fill="#93a3c6" font-size="14" text-anchor="middle">Docker</text>
   <svg x="576.0" y="792" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -335,7 +334,7 @@
         </g>
         
   </svg>
-  <text x="602" y="868" fill="#8fa497" font-size="14" text-anchor="middle">GitHub Actions</text>
+  <text x="602" y="868" fill="#93a3c6" font-size="14" text-anchor="middle">GitHub Actions</text>
   <svg x="688.0" y="792" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -343,7 +342,7 @@
         </g>
         
   </svg>
-  <text x="714" y="868" fill="#8fa497" font-size="14" text-anchor="middle">Linux</text>
+  <text x="714" y="868" fill="#93a3c6" font-size="14" text-anchor="middle">Linux</text>
   <svg x="800.0" y="792" width="52" height="52" viewBox="0 0 256 256">
     
         <g transform="translate(0, 0)">
@@ -351,6 +350,6 @@
         </g>
         
   </svg>
-  <text x="826" y="868" fill="#8fa497" font-size="14" text-anchor="middle">Figma</text>
+  <text x="826" y="868" fill="#93a3c6" font-size="14" text-anchor="middle">Figma</text>
   </g>
 </svg>

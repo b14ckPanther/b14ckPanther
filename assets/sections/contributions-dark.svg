@@ -3,9 +3,8 @@
   <title id="t">Contributions</title>
   <desc id="d">Contributions</desc>
   <g font-family="Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-  <text x="40" y="64" fill="#fbf7ec" font-size="44" font-weight="700" letter-spacing="-0.6">Contributions</text>
+  <text x="40" y="64" fill="#f7f9fd" font-size="44" font-weight="700" letter-spacing="-0.6">Contributions</text>
   <path d="M 359 50 H 1142" stroke="#d9a54c" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="1 9" stroke-linecap="round"/>
   <circle cx="1154" cy="50" r="6" fill="#d9a54c"/>
-  <circle cx="1154" cy="50" r="12" fill="none" stroke="#d9a54c" stroke-opacity="0.35"/>
   </g>
 </svg>
