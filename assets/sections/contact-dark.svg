@@ -3,12 +3,11 @@
   <title id="t">Get in touch</title>
   <desc id="d">I&#x27;m looking for a junior software engineering role: full-stack, frontend or mobile. I like owning a feature all the way, from the data model to the last pixel. Darb, my side project, is the best example of how I work. If that sounds useful to your team, I&#x27;d love to talk.</desc>
   <g font-family="Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-  <text x="40" y="64" fill="#fbf7ec" font-size="44" font-weight="700" letter-spacing="-0.6">Get in touch</text>
+  <text x="40" y="64" fill="#f7f9fd" font-size="44" font-weight="700" letter-spacing="-0.6">Get in touch</text>
   <path d="M 324 50 H 1142" stroke="#d9a54c" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="1 9" stroke-linecap="round"/>
   <circle cx="1154" cy="50" r="6" fill="#d9a54c"/>
-  <circle cx="1154" cy="50" r="12" fill="none" stroke="#d9a54c" stroke-opacity="0.35"/>
-  <text x="40" y="124" fill="#c3cfc6" font-size="22" xml:space="preserve">I&#x27;m looking for a junior software engineering role: full-stack, frontend or mobile. I like</text>
-  <text x="40" y="158" fill="#c3cfc6" font-size="22" xml:space="preserve">owning a feature all the way, from the data model to the last pixel. Darb, my side project,</text>
-  <text x="40" y="192" fill="#c3cfc6" font-size="22" xml:space="preserve">is the best example of how I work. If that sounds useful to your team, I&#x27;d love to talk.</text>
+  <text x="40" y="124" fill="#c9d6ee" font-size="22" xml:space="preserve">I&#x27;m looking for a junior software engineering role: full-stack, frontend or mobile. I like</text>
+  <text x="40" y="158" fill="#c9d6ee" font-size="22" xml:space="preserve">owning a feature all the way, from the data model to the last pixel. Darb, my side project,</text>
+  <text x="40" y="192" fill="#c9d6ee" font-size="22" xml:space="preserve">is the best example of how I work. If that sounds useful to your team, I&#x27;d love to talk.</text>
   </g>
 </svg>

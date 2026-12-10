@@ -9,15 +9,11 @@
   <title id="t">Nour Alden Mousa</title>
   <desc id="d">Junior full-stack and mobile developer with a B.Sc. in Information Systems Engineering, AI specialization (GPA 86), open to junior software engineering roles. Builds products end to end, from the database and API to the interface.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#08241a"/>
-      <stop offset="0.55" stop-color="#051811"/>
-      <stop offset="1" stop-color="#03110c"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="935" cy="230" r="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#d9a54c" stop-opacity="0.28"/>
-      <stop offset="0.5" stop-color="#d9a54c" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#d9a54c" stop-opacity="0"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#020814"/><stop offset="0.55" stop-color="#050f2a"/><stop offset="1" stop-color="#0c2257"/></linearGradient>
+    <radialGradient id="glow" cx="935" cy="470" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1848bc" stop-opacity="0.62"/>
+      <stop offset="0.5" stop-color="#1848bc" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#1848bc" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#f0c77a"/>
@@ -33,6 +29,7 @@
   <g clip-path="url(#frame)">
     <rect width="1200" height="420" fill="url(#bg)"/>
     <rect width="1200" height="420" fill="url(#glow)"/>
+    <g fill="#f7f9fd"><circle cx="118" cy="58" r="1.1" opacity="0.7"/><circle cx="322" cy="34" r="0.8" opacity="0.5"/><circle cx="486" cy="84" r="1" opacity="0.55"/><circle cx="604" cy="46" r="0.7" opacity="0.45"/><circle cx="690" cy="118" r="1.2" opacity="0.6"/><circle cx="742" cy="40" r="0.8" opacity="0.5"/><circle cx="1096" cy="52" r="1" opacity="0.6"/><circle cx="1150" cy="130" r="0.8" opacity="0.45"/><circle cx="1118" cy="236" r="0.9" opacity="0.4"/><circle cx="676" cy="214" r="0.7" opacity="0.4"/><circle cx="566" cy="300" r="0.8" opacity="0.35"/><circle cx="38" cy="196" r="0.8" opacity="0.4"/><circle cx="252" cy="372" r="0.7" opacity="0.3"/><circle cx="1166" cy="330" r="0.8" opacity="0.3"/><circle cx="880" cy="30" r="0.7" opacity="0.45"/><circle cx="420" cy="150" r="0.6" opacity="0.35"/></g>
 
     <!-- The path to the door: draws once on load -->
     <path d="M 430 432 C 620 412 800 404 872 384 C 900 376 916 366 924 352" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" stroke-dasharray="700" stroke-dashoffset="700">
@@ -44,15 +41,15 @@
 
     <!-- Words -->
     <g font-family="Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-      <text x="72" y="150" fill="#fbf7ec" font-size="60" font-weight="700" letter-spacing="-1">Nour Alden Mousa</text>
-      <text x="74" y="200" fill="#f0c77a" font-size="25" font-weight="500">Junior full-stack and mobile developer</text>
+      <text x="72" y="150" fill="#f7f9fd" font-size="60" font-weight="700" letter-spacing="-1">Nour Alden Mousa</text>
+      <text x="74" y="200" fill="#c8dcf8" font-size="25" font-weight="500">Junior full-stack and mobile developer</text>
       <rect x="74" y="230" width="380" height="2" fill="url(#rule)"/>
-      <text x="74" y="276" fill="#a9b8ad" font-size="19">
+      <text x="74" y="276" fill="#b2c0dd" font-size="19">
         <tspan x="74">I build products end to end, from the database to the last pixel.</tspan>
         <tspan x="74" dy="30">B.Sc. Information Systems Engineering (AI specialization), GPA 86.</tspan>
         <tspan x="74" dy="30" fill="#f0c77a">Open to junior software engineering roles.</tspan>
       </text>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="419" rx="27.5" fill="none" stroke="#1d5a43" stroke-opacity="0.6"/>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="27.5" fill="none" stroke="#1848bc" stroke-opacity="0.6"/>
 </svg>

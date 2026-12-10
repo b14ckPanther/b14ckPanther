@@ -3,13 +3,12 @@
   <title id="t">Darb Lab</title>
   <desc id="d">Darb doesn&#x27;t need Java, .NET or machine learning, so I learn them here by building real things with them. Each project works on its own, but they&#x27;re also connected: they all send events into Darb Budokai, a game where my character levels up from what I actually do during the day.</desc>
   <g font-family="Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-  <text x="40" y="64" fill="#0b2a1f" font-size="44" font-weight="700" letter-spacing="-0.6">Darb Lab</text>
+  <text x="40" y="64" fill="#061633" font-size="44" font-weight="700" letter-spacing="-0.6">Darb Lab</text>
   <path d="M 256 50 H 1142" stroke="#c08a2e" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="1 9" stroke-linecap="round"/>
   <circle cx="1154" cy="50" r="6" fill="#c08a2e"/>
-  <circle cx="1154" cy="50" r="12" fill="none" stroke="#c08a2e" stroke-opacity="0.35"/>
-  <text x="40" y="124" fill="#3b5148" font-size="22" xml:space="preserve">Darb doesn&#x27;t need Java, .NET or machine learning, so I learn them here by building real</text>
-  <text x="40" y="158" fill="#3b5148" font-size="22" xml:space="preserve">things with them. Each project works on its own, but they&#x27;re also connected: they all</text>
-  <text x="40" y="192" fill="#3b5148" font-size="22" xml:space="preserve">send events into Darb Budokai, a game where my character levels up from what I</text>
-  <text x="40" y="226" fill="#3b5148" font-size="22" xml:space="preserve">actually do during the day.</text>
+  <text x="40" y="124" fill="#2f3d5e" font-size="22" xml:space="preserve">Darb doesn&#x27;t need Java, .NET or machine learning, so I learn them here by building real</text>
+  <text x="40" y="158" fill="#2f3d5e" font-size="22" xml:space="preserve">things with them. Each project works on its own, but they&#x27;re also connected: they all</text>
+  <text x="40" y="192" fill="#2f3d5e" font-size="22" xml:space="preserve">send events into Darb Budokai, a game where my character levels up from what I</text>
+  <text x="40" y="226" fill="#2f3d5e" font-size="22" xml:space="preserve">actually do during the day.</text>
   </g>
 </svg>

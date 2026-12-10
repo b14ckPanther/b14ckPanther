@@ -9,43 +9,43 @@
   <circle cx="50" cy="449" r="6" fill="#c08a2e"/>
   <circle cx="50" cy="573" r="6" fill="#c08a2e"/>
   <circle cx="50" cy="697" r="6" fill="#c08a2e"/>
-  <text x="40" y="52" fill="#0b2a1f" font-size="30" font-weight="700" letter-spacing="-0.3">How it's built</text>
-  <text x="80" y="118" fill="#0b2a1f" font-size="22" font-weight="500">Our own backend</text>
-  <text x="400" y="118" fill="#3b5148" font-size="19.5">No backend-as-a-service. We wrote the NestJS API for search, places, media, admin,</text>
-  <text x="400" y="148" fill="#3b5148" font-size="19.5">helpers and pricing on our own PostgreSQL schema (PostGIS and pgvector), with</text>
-  <text x="400" y="178" fill="#3b5148" font-size="19.5">Redis for caching and rate limits. The API and the web app share the same zod</text>
-  <text x="400" y="208" fill="#3b5148" font-size="19.5">contracts, so a field that doesn&#x27;t match breaks the build instead of production. Clerk</text>
-  <text x="400" y="238" fill="#3b5148" font-size="19.5">handles sign-in, and that&#x27;s the only outside service in the core.</text>
-  <text x="80" y="302" fill="#0b2a1f" font-size="22" font-weight="500">Search in two steps</text>
-  <text x="400" y="302" fill="#3b5148" font-size="19.5">Results appear instantly from an index in the browser while you type. Then a language</text>
-  <text x="400" y="332" fill="#3b5148" font-size="19.5">model works out what you meant, with a strict schema and 1.5 seconds to answer, and</text>
-  <text x="400" y="362" fill="#3b5148" font-size="19.5">matches it against what each business offers, down to single menu items. If the model</text>
-  <text x="400" y="392" fill="#3b5148" font-size="19.5">is slow, you still have the instant results.</text>
-  <text x="80" y="456" fill="#0b2a1f" font-size="22" font-weight="500">One map for everything</text>
-  <text x="400" y="456" fill="#3b5148" font-size="19.5">Country, town, category and business are the same MapLibre map at different zoom</text>
-  <text x="400" y="486" fill="#3b5148" font-size="19.5">levels. We host the vector tiles ourselves on Cloudflare R2, so there&#x27;s no bill per map</text>
-  <text x="400" y="516" fill="#3b5148" font-size="19.5">view and nobody tracking our users.</text>
-  <text x="80" y="580" fill="#0b2a1f" font-size="22" font-weight="500">Data you can trace</text>
-  <text x="400" y="580" fill="#3b5148" font-size="19.5">Listings come from government registers and OpenStreetMap, deduplicated and</text>
-  <text x="400" y="610" fill="#3b5148" font-size="19.5">geocoded. Where the open maps miss a town, Darb Helpers and our own street</text>
-  <text x="400" y="640" fill="#3b5148" font-size="19.5">capture fill the gap, and every addition gets reviewed before it goes live.</text>
-  <text x="80" y="704" fill="#0b2a1f" font-size="22" font-weight="500">A red build doesn&#x27;t ship</text>
-  <text x="400" y="704" fill="#3b5148" font-size="19.5">Every pull request runs type checks, about 1,500 unit and integration tests against a</text>
-  <text x="400" y="734" fill="#3b5148" font-size="19.5">real database, Playwright on desktop and phone, WCAG AA checks on every page,</text>
-  <text x="400" y="764" fill="#3b5148" font-size="19.5">performance budgets per route, and 103 real search queries that catch drops in result</text>
-  <text x="400" y="794" fill="#3b5148" font-size="19.5">quality.</text>
-  <path d="M 40 844 H 1160" stroke="#dde5df"/>
-  <rect x="40" y="866" width="104" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="55" y="890" fill="#1d3a2e" font-size="16" font-weight="500">Next.js</text>
-  <rect x="154.0" y="866" width="82" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="169.0" y="890" fill="#1d3a2e" font-size="16" font-weight="500">NestJS</text>
-  <rect x="245.824" y="866" width="81" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="260.824" y="890" fill="#1d3a2e" font-size="16" font-weight="500">Prisma</text>
-  <rect x="336.352" y="866" width="118" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="351.352" y="890" fill="#1d3a2e" font-size="16" font-weight="500">PostgreSQL</text>
-  <rect x="464.544" y="866" width="88" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="479.544" y="890" fill="#1d3a2e" font-size="16" font-weight="500">PostGIS</text>
-  <rect x="562.3199999999999" y="866" width="97" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="577.3199999999999" y="890" fill="#1d3a2e" font-size="16" font-weight="500">pgvector</text>
-  <rect x="669.04" y="866" width="71" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="684.04" y="890" fill="#1d3a2e" font-size="16" font-weight="500">Redis</text>
-  <rect x="749.68" y="866" width="124" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="764.68" y="890" fill="#1d3a2e" font-size="16" font-weight="500">MapLibre GL</text>
-  <rect x="883.184" y="866" width="132" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="898.184" y="890" fill="#1d3a2e" font-size="16" font-weight="500">Cloudflare R2</text>
-  <rect x="1024.912" y="866" width="87" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="1039.912" y="890" fill="#1d3a2e" font-size="16" font-weight="500">Railway</text>
-  <rect x="40" y="912" width="78" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="55" y="936" fill="#1d3a2e" font-size="16" font-weight="500">Vercel</text>
-  <rect x="127.952" y="912" width="109" height="36" rx="18" fill="#f3f6f2" stroke="#c9d8ce"/><text x="142.952" y="936" fill="#1d3a2e" font-size="16" font-weight="500">Turborepo</text>
+  <text x="40" y="52" fill="#061633" font-size="30" font-weight="700" letter-spacing="-0.3">How it's built</text>
+  <text x="80" y="118" fill="#061633" font-size="22" font-weight="500">Our own backend</text>
+  <text x="400" y="118" fill="#2f3d5e" font-size="19.5">No backend-as-a-service. We wrote the NestJS API for search, places, media, admin,</text>
+  <text x="400" y="148" fill="#2f3d5e" font-size="19.5">helpers and pricing on our own PostgreSQL schema (PostGIS and pgvector), with</text>
+  <text x="400" y="178" fill="#2f3d5e" font-size="19.5">Redis for caching and rate limits. The API and the web app share the same zod</text>
+  <text x="400" y="208" fill="#2f3d5e" font-size="19.5">contracts, so a field that doesn&#x27;t match breaks the build instead of production. Clerk</text>
+  <text x="400" y="238" fill="#2f3d5e" font-size="19.5">handles sign-in, and that&#x27;s the only outside service in the core.</text>
+  <text x="80" y="302" fill="#061633" font-size="22" font-weight="500">Search in two steps</text>
+  <text x="400" y="302" fill="#2f3d5e" font-size="19.5">Results appear instantly from an index in the browser while you type. Then a language</text>
+  <text x="400" y="332" fill="#2f3d5e" font-size="19.5">model works out what you meant, with a strict schema and 1.5 seconds to answer, and</text>
+  <text x="400" y="362" fill="#2f3d5e" font-size="19.5">matches it against what each business offers, down to single menu items. If the model</text>
+  <text x="400" y="392" fill="#2f3d5e" font-size="19.5">is slow, you still have the instant results.</text>
+  <text x="80" y="456" fill="#061633" font-size="22" font-weight="500">One map for everything</text>
+  <text x="400" y="456" fill="#2f3d5e" font-size="19.5">Country, town, category and business are the same MapLibre map at different zoom</text>
+  <text x="400" y="486" fill="#2f3d5e" font-size="19.5">levels. We host the vector tiles ourselves on Cloudflare R2, so there&#x27;s no bill per map</text>
+  <text x="400" y="516" fill="#2f3d5e" font-size="19.5">view and nobody tracking our users.</text>
+  <text x="80" y="580" fill="#061633" font-size="22" font-weight="500">Data you can trace</text>
+  <text x="400" y="580" fill="#2f3d5e" font-size="19.5">Listings come from government registers and OpenStreetMap, deduplicated and</text>
+  <text x="400" y="610" fill="#2f3d5e" font-size="19.5">geocoded. Where the open maps miss a town, Darb Helpers and our own street</text>
+  <text x="400" y="640" fill="#2f3d5e" font-size="19.5">capture fill the gap, and every addition gets reviewed before it goes live.</text>
+  <text x="80" y="704" fill="#061633" font-size="22" font-weight="500">A red build doesn&#x27;t ship</text>
+  <text x="400" y="704" fill="#2f3d5e" font-size="19.5">Every pull request runs type checks, about 1,500 unit and integration tests against a</text>
+  <text x="400" y="734" fill="#2f3d5e" font-size="19.5">real database, Playwright on desktop and phone, WCAG AA checks on every page,</text>
+  <text x="400" y="764" fill="#2f3d5e" font-size="19.5">performance budgets per route, and 103 real search queries that catch drops in result</text>
+  <text x="400" y="794" fill="#2f3d5e" font-size="19.5">quality.</text>
+  <path d="M 40 844 H 1160" stroke="#dce6f6"/>
+  <rect x="40" y="866" width="104" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="55" y="890" fill="#0d2152" font-size="16" font-weight="500">Next.js</text>
+  <rect x="154.0" y="866" width="82" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="169.0" y="890" fill="#0d2152" font-size="16" font-weight="500">NestJS</text>
+  <rect x="245.824" y="866" width="81" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="260.824" y="890" fill="#0d2152" font-size="16" font-weight="500">Prisma</text>
+  <rect x="336.352" y="866" width="118" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="351.352" y="890" fill="#0d2152" font-size="16" font-weight="500">PostgreSQL</text>
+  <rect x="464.544" y="866" width="88" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="479.544" y="890" fill="#0d2152" font-size="16" font-weight="500">PostGIS</text>
+  <rect x="562.3199999999999" y="866" width="97" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="577.3199999999999" y="890" fill="#0d2152" font-size="16" font-weight="500">pgvector</text>
+  <rect x="669.04" y="866" width="71" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="684.04" y="890" fill="#0d2152" font-size="16" font-weight="500">Redis</text>
+  <rect x="749.68" y="866" width="124" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="764.68" y="890" fill="#0d2152" font-size="16" font-weight="500">MapLibre GL</text>
+  <rect x="883.184" y="866" width="132" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="898.184" y="890" fill="#0d2152" font-size="16" font-weight="500">Cloudflare R2</text>
+  <rect x="1024.912" y="866" width="87" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="1039.912" y="890" fill="#0d2152" font-size="16" font-weight="500">Railway</text>
+  <rect x="40" y="912" width="78" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="55" y="936" fill="#0d2152" font-size="16" font-weight="500">Vercel</text>
+  <rect x="127.952" y="912" width="109" height="36" rx="6" fill="#f2f6fd" stroke="#c8dcf8"/><text x="142.952" y="936" fill="#0d2152" font-size="16" font-weight="500">Turborepo</text>
   </g>
 </svg>
