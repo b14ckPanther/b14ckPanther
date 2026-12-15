@@ -45,6 +45,9 @@
 </picture>
 
 <p>
+<a href="https://mochi.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/c5e013f1fba7a9dd3c8dc2cd7f5158e217d2dea2/assets/projects/mochi.svg" width="98.5%" alt="Mochi: a 3D teacher that sits on your code. It guides you step by step, or solves live in your editor, and draws trees and graphs when a picture helps. Claude agent, Python graded in the browser, Next.js and three.js. Try it at mochi.darb.co.il."/></a>
+</p>
+<p>
 <a href="https://royale.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/1a05d94660911ea421ed31db0d41b3bd5816d828/assets/projects/darb-royale.svg" width="98.5%" alt="Darb Royale: a battle royale game that runs in the browser. Drop in, loot, fight bots and outlast the gold zone. Three.js, Rapier and Playwright tests. Play at royale.darb.co.il."/></a>
 </p>
 <p>
@@ -56,6 +59,7 @@
 <a href="https://zangeel.dev"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/e83ce4bbdc4e9e38e00cb7ed33258c5bb70e5e04/assets/projects/nours-world.svg" width="49%" alt="Nour's World: a playable 3D portfolio. Drive an island where every landmark is a product."/></a>
 </p>
 
+<a href="https://github.com/b14ckPanther/mochi"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/c5e013f1fba7a9dd3c8dc2cd7f5158e217d2dea2/assets/buttons/src-mochi.svg" height="34" alt="Source: mochi"/></a>
 <a href="https://github.com/b14ckPanther/darb-royale"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/1a05d94660911ea421ed31db0d41b3bd5816d828/assets/buttons/src-darb-royale.svg" height="34" alt="Source: darb-royale"/></a>
 <a href="https://github.com/b14ckPanther/PazShifts"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/e83ce4bbdc4e9e38e00cb7ed33258c5bb70e5e04/assets/buttons/src-pazshifts.svg" height="34" alt="Source: PazShifts (YellowShifts)"/></a>
 <a href="https://github.com/b14ckPanther/Darb_Rest"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/e83ce4bbdc4e9e38e00cb7ed33258c5bb70e5e04/assets/buttons/src-darb-rest.svg" height="34" alt="Source: Darb_Rest"/></a>
