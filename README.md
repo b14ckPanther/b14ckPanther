@@ -51,6 +51,9 @@
 <a href="https://royale.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/1a05d94660911ea421ed31db0d41b3bd5816d828/assets/projects/darb-royale.svg" width="98.5%" alt="Darb Royale: a battle royale game that runs in the browser. Drop in, loot, fight bots and outlast the gold zone. Three.js, Rapier and Playwright tests. Play at royale.darb.co.il."/></a>
 </p>
 <p>
+<a href="https://github.com/b14ckPanther/Ludo_Alligator"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/c4d3254b1f4a6f8d9443492b1ccc1f9409fb6d93/assets/projects/ludo.svg" width="98.5%" alt="Ludo: the board game as an anime. Captures cut to an anime scene with Japanese voices, three 3D boards, friends or computer players, 521 tests. Java 17, Swing, JavaFX and SQLite. Built by a team of four."/></a>
+</p>
+<p>
 <a href="https://paz.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/e83ce4bbdc4e9e38e00cb7ed33258c5bb70e5e04/assets/projects/yellowshifts.svg" width="49%" alt="YellowShifts: shift scheduling and NFC attendance for fuel stations, in use at three Paz stations."/></a>
 <a href="https://rest.darb.co.il"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/e83ce4bbdc4e9e38e00cb7ed33258c5bb70e5e04/assets/projects/darb-rest.svg" width="49%" alt="Darb REST: digital menus and WhatsApp ordering for restaurants and cafés, run by the owners."/></a>
 </p>
@@ -61,6 +64,7 @@
 
 <a href="https://github.com/b14ckPanther/mochi"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/c5e013f1fba7a9dd3c8dc2cd7f5158e217d2dea2/assets/buttons/src-mochi.svg" height="34" alt="Source: mochi"/></a>
 <a href="https://github.com/b14ckPanther/darb-royale"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/1a05d94660911ea421ed31db0d41b3bd5816d828/assets/buttons/src-darb-royale.svg" height="34" alt="Source: darb-royale"/></a>
+<a href="https://github.com/b14ckPanther/Ludo_Alligator"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/c4d3254b1f4a6f8d9443492b1ccc1f9409fb6d93/assets/buttons/src-ludo.svg" height="34" alt="Source: Ludo_Alligator"/></a>
 <a href="https://github.com/b14ckPanther/PazShifts"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/e83ce4bbdc4e9e38e00cb7ed33258c5bb70e5e04/assets/buttons/src-pazshifts.svg" height="34" alt="Source: PazShifts (YellowShifts)"/></a>
 <a href="https://github.com/b14ckPanther/Darb_Rest"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/e83ce4bbdc4e9e38e00cb7ed33258c5bb70e5e04/assets/buttons/src-darb-rest.svg" height="34" alt="Source: Darb_Rest"/></a>
 <a href="https://github.com/Lzbedat3/Caramel_next"><img src="https://raw.githubusercontent.com/b14ckPanther/b14ckPanther/e83ce4bbdc4e9e38e00cb7ed33258c5bb70e5e04/assets/buttons/src-caramel.svg" height="34" alt="Source: Caramel, on Lama's profile"/></a>
